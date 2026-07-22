@@ -1,16 +1,16 @@
-## Hi there 👋
+## Welcome to my profile! 👋
 
-<!--
-**jaidenh118/jaidenh118** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Jaiden, a 2nd year Software Engineering student from Melbourne, Australia.
 
-Here are some ideas to get you started:
+This profile is where I upload both projects completed as part of my studies, as well as any personal projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools and tech
+- React, Next.js, TypeScript, Chakra UI
+- Python, Java, C++
+- Usage of Git for version control
+
+## A bit about me outside of development
+- Plays many games and compete online in my free time 🎮
+- Obsessed with all things music and going to concerts 🎵
+- Enjoys going on spontaneous adventures either solo or with friends 🗺️
+- Loves building things and coming up with solutions to problems 🤔
